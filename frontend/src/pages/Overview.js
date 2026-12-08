@@ -4,7 +4,7 @@ import Top from "../components/Header";
 import HoverBox from "../components/HoverBox"
 import AltBox from "../components/TransparentBox";
 import ExploreButton from "../components/ExploreButton";
-import shelf from "../images/books on shelves.jpeg"
+import shelf from "../images/books-on-shelves.jpeg"
 import specImg from "../images/book_2.png"
 import offImg from "../images/offprints-image.png"
 import header from "../images/lightheader.jpg"
